@@ -1,0 +1,58 @@
+<br>
+
+<br>
+<h2 style="color:#2f3542 ;text-align: center;"><STRong>SALE DETAILS</STRong></h2>
+<br>
+<table class="table table-bordered table-striped">
+  <thead>
+    <tr>
+      <th scope="col">SR.NO</th>
+      <th scope="col">Medicine Id</th>
+      <th scope="col">Sale Date</th>
+      <th scope="col">Sale Cost</th>
+    <th scope="col">Sale Quantity</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let sale of SaleList; let i=index">
+      <td>{{i+1}}</td>
+      <td>{{sale.MEDID}}</td>
+      <td>{{sale.SALEDATE | date}}</td>
+      <td>{{sale.SALEPRICE}}</td>
+      <td>{{sale.SALEQUANTITY}}</td>
+    </tr>
+  </tbody>
+</table>
+<br>
+<br>
+<h2 style="color: #2f3542;text-align: center;"><strong>PURCHASE DETAILS</strong> </h2>
+<br>
+
+<table class="table table-bordered table-striped">
+  <thead>
+    <tr>
+      <th scope="col">SR.NO</th>
+      <th scope="col">Medicine Name</th>
+      <th scope="col">Expiry Date</th>
+      <th scope="col">Purchase Price</th>
+      <th scope="col">Purchase Quantity</th>
+      <th scope="col">Available Quantity</th>
+      <th scope="col">Supplier Name</th>
+      
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let purchase of PurchaseList; let i=index">
+      <td>{{i+1}}</td>
+       <td>{{purchase.MEDNAME}}</td>
+      <td>{{purchase.EXPIRYDATE | date}}</td>
+      <td>{{purchase.PURCHASEPRICE}}</td>
+      <td>{{purchase.PURCHASEQUANTITY}}</td>
+      <td>{{purchase.AVAILABLEQUANTITY}}</td>
+      <td>{{purchase.SUPNAME}}</td>
+    </tr>
+  </tbody>
+</table>
+
+
+

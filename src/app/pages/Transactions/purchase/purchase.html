@@ -1,0 +1,42 @@
+<div class="container">
+  <div class="box">
+    <h2 style="color: #2f3542;"><strong>ADD PURCHASE DETAILS</strong></h2>
+    <form #usersForm="ngForm" (ngSubmit)="addpurchase(); usersForm.resetForm()">
+      <label>Medicine:  </label>
+      <select [(ngModel)]="purchase.medid" name="medid" class="formcontrol" required>
+        <option value=""disabled>Select Medicine</option>
+        <option *ngFor="let med of medicines" [value]="med.MEDID">
+          {{ med.MEDNAME }}
+        </option>
+      </select>
+      <br><br>
+      <label>Supplier:  </label>
+      <select [(ngModel)]="purchase.supid" name="supid" class="formcontrol" required>
+        <option value=""disabled>Select Supplier</option>
+        <option *ngFor="let sup of suppliers" [value]="sup.SUPID">
+          {{ sup.SUPNAME }}
+        </option>
+      </select>
+      <br><br>
+      <label>Expiry Date: </label>
+      <input type="date" [(ngModel)]="purchase.expiryDate" name="expirydate" class="formcontrol" placeholder="Enter Expiry Date" required />
+      <br><br>
+
+      <label>Purchase Price:  </label>
+      <input type="number" [(ngModel)]="purchase.purchaseprice" name="purchaseprice" placeholder="Enter Price" class="formcontrol" required />
+      <br><br>
+      <label>Purchase Quantity:  </label>
+      <input type="number" [(ngModel)]="purchase.purchasequantity" name="purchasequantity" placeholder="Enter Quantity" class="formcontrol" required />
+      <br><br>
+
+      <button type="submit" class="btn btn-success">Add Purchase</button>
+
+      <div *ngIf="msg" class="alert alert-info mt-2" style="color: green;">
+          {{msg}}
+      </div>
+       <div *ngIf="errmsg" class="alert alert-info mt-2"  style="color: red;">
+          {{errmsg}}
+      </div>
+    </form>
+  </div>
+</div>

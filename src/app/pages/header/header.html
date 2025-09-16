@@ -1,0 +1,45 @@
+<nav>
+  <h1 style="text-align: center;background-color:#fbe4e9;padding: 8px; color: #2f3542;font-family:Georgia, 'Times New Roman', Times, serif;"><strong>SMART INVENTORY MEDICAL STORE</strong> </h1>
+   <i class="fa fa-user icon"
+    style="position: absolute; right: 20px; top: 12px; cursor: pointer; font-size: 22px; color: #2f3542; padding-top: 6px; padding-right: 15px; "
+    (click)="toggleUserDetails()"></i>
+<h3 (click)="toggleUserDetails()" style="position: absolute; right: 20px; top: 12px; color: #2f3542; font-size: 12px; padding-top: 30px;">
+My Profile
+</h3>
+<div *ngIf="showDetails" class="user-details-box">
+  <p><strong>Username:</strong> {{ userDetails.username }}</p>
+  <p><strong>Email:</strong> {{ userDetails.email }}</p>
+  <p><strong>Role:</strong> {{ userDetails.role }}</p>
+</div>
+
+    </nav>
+
+  <!--<div class="collapse navbar-collapse" id="navbarSupportedContent">
+    <ul class="navbar-nav mr-auto">
+      <li class="nav-item active">
+        <a class="nav-link" href="#">Home <span class="sr-only"></span></a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="#">Link</a>
+      </li>
+      <li class="nav-item dropdown">
+        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+          Dropdown
+        </a>
+        <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+          <a class="dropdown-item" href="#">Action</a>
+          <a class="dropdown-item" href="#">Another action</a>
+          <div class="dropdown-divider"></div>
+          <a class="dropdown-item" href="#">Something else here</a>
+        </div>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link disabled" href="#">Disabled</a>
+      </li>
+    </ul>
+    <form class="form-inline my-2 my-lg-0">
+      <input class="form-control mr-sm-2" type="search" placeholder="Search" aria-label="Search">
+      <button class="btn btn-outline-success my-2 my-sm-0" type="submit">Search</button>
+    </form>
+  </div>-->
+  

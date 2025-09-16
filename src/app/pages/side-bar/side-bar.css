@@ -1,0 +1,68 @@
+.sidebar {
+
+  width: 220px;
+
+  background-color: #2f3542;
+
+  color: #fff;
+
+  height: 100vh;
+
+  padding: 15px;
+
+}
+
+
+
+.menu-item {
+
+  padding: 10px;
+
+  cursor: pointer;
+
+  border-radius: 4px;
+
+  display: flex;
+
+  justify-content: space-between;
+
+  text-decoration: none;
+
+  color: white;
+
+}
+.menuitem{
+  cursor: pointer;
+}
+
+
+
+.menu-item:hover,
+
+.menu-item.active,.submenu a:hover {
+
+  background-color: #57606f;
+
+}
+
+
+
+.submenu {
+
+  margin-left: 15px;
+
+}
+
+
+
+.submenu a{
+
+  text-decoration: none;
+
+  color: white;
+
+  padding-bottom: 2px;
+
+  padding: 5px;
+
+}

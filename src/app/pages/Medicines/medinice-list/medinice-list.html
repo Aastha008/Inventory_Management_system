@@ -1,0 +1,37 @@
+<p-toast></p-toast>
+<p-confirmDialog appendTo="body"></p-confirmDialog>
+<h2 style="color: #2f3542;text-align: center;"><strong>MEDICINES LIST</strong></h2>
+<br>
+  <table class="table table-bordered table-striped">
+  <thead>
+    <tr>
+      <th scope="col">Sr.No</th>
+      <th scope="col">Medicine Id</th>
+      <th scope="col">Medicine Name</th>
+      <th scope="col">Medicine Type</th>
+      <th scope="col">Salt Type</th>
+      <th scope="col">Manufacturing Date</th>
+       <th scope="col">Delete med</th>
+       
+
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let medicine of medicineList; let i = index">
+      <td>{{i+1}}</td>
+      <td>{{medicine.MEDID}}</td>
+      <td>{{medicine.MEDNAME}}</td>
+      <td>{{medicine.MEDTYPE}}</td>
+      <td>{{medicine.SALTTYPE}}</td>
+      <td>{{medicine.MANUFACDATE}}</td>
+     <td>
+  <i class="fa fa-trash delete-icon" (click)="deleteMed(medicine.MEDID)"></i>
+  
+</td>
+
+
+    </tr>
+  </tbody>
+</table>
+<div *ngIf="msg"  class="alert alert-info mt-2" style="color: green;">{{msg}}</div>
+<div *ngIf="errmsg"  class="alert alert-info mt-2" style="color: red;">{{errmsg}}</div>

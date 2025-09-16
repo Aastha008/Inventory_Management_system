@@ -1,0 +1,62 @@
+.container {
+  display: flex;
+  align-items: center;     
+  justify-content: flex-start; 
+  height: 100vh;           
+  padding-left: 50px;
+}
+.box {
+  width: 350px;
+  padding: 25px;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  background: linear-gradient(135deg, #f0ccd4, #e5dee3);
+}
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+input.formcontrol {
+  width: 100%;
+  padding: 8px;
+  border: 2px solid #ccc;
+  border-radius: 6px;
+  text-align: center;
+  padding-right: 4px;
+
+  
+}
+
+
+
+button {
+  width: 100%;
+  padding: 10px;
+  background-color: cadetblue;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+button:hover{
+    background-color: rgb(37, 97, 99);
+}
+button:disabled {
+  background-color: #90caf9;
+  cursor: not-allowed;
+}
+.outer-login{
+  background-image: url(../../../assests/med.jpg);
+  background-repeat: no-repeat;
+  height: 100vh;
+background-size: cover;
+}

@@ -1,0 +1,37 @@
+
+
+<div class="container">
+    <div class="box">
+        <h2 style="color: #2f3542;"><strong>ADD SUPPLIER</strong></h2>
+        <form #usersForm="ngForm" (ngSubmit)="login(); usersForm.resetForm()">
+            <label>Supplier Name: </label>
+            <input type="text" [(ngModel)]="supplier.supname" name="supid" placeholder="Enter Supplier Name" class="formcontrol" required  #name="ngModel" required pattern="^[a-zA-Z0-9 ]+$">
+            <div *ngIf="name.invalid" style="color:red;">
+            <small *ngIf="name.errors?.['pattern']"> Name should contain only letters, numbers, and spaces.</small>
+</div>
+<br>
+
+            <label>Supplier Email:</label>
+            <input type="text" [(ngModel)]="supplier.supemail" name="supemail" placeholder="Enter Supplier Email"
+                class="formcontrol" pattern="^[a-zA-Z0-9]+@[a-zA-Z0-9]+$" required  #email="ngModel">
+                <div *ngIf="email.invalid" style="color:red;">
+                <small *ngIf="email.errors?.['pattern']">Invalid email format.</small>
+                </div>
+                <br>
+            <label>Supplier Address: </label>
+            <input type="text" [(ngModel)]="supplier.supadd" name="supadd" placeholder="Enter Supplier Address"
+                class="formcontrol" required>
+                <div *ngIf="errmsg" style="color: red;">
+                        {{errmsg}}
+                </div>
+            <br>
+            <br>
+            <button type="submit" class="btn btn-outline-success">Add</button>
+                <br>
+        <div *ngIf="msg" class="alert alert-info mt-2" style="color: green; ">
+                    {{msg}}
+            </div>
+        </form>
+    </div>
+</div>
+

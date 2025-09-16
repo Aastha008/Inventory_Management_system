@@ -1,0 +1,22 @@
+<div class="outer-login">
+<div class="container">
+  
+    <div class="image-login">
+      
+    </div>
+    <div class="box">
+    <h2>Login</h2>
+    <form #UserForm="ngForm" (ngSubmit)="login()">
+      <input type="text" placeholder="enter username" [(ngModel)]="user.username" name="username" class="formcontrol">
+      <br><br>
+      <input type="password" placeholder="enter password" [(ngModel)]="user.password" name="password"
+        class="formcontrol">
+      <br><br>
+      <button type="submit">LOGIN</button>
+      <div *ngIf="errmsg" style="color: red; text-align: center;">
+          {{errmsg}}
+        </div>
+    </form>
+  </div>
+  </div>
+</div>

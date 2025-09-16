@@ -1,0 +1,29 @@
+<br>
+<br>
+<h3>Medicines expirying in next 30 days</h3>
+<br>
+<table class="table table-bordered table-striped">
+  <thead>
+    <tr>
+      <th scope="col">SR.NO</th>
+      <th scope="col">Medicine Id</th>
+      <th scope="col">Medicine Name</th>
+      <th scope="col">Expiry Date</th>
+      <th scope="col">Purchase Price</th>
+      <th scope="col">Purchase Quantity</th>
+      <th scope="col">Supplier Id</th>
+      
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let expiry of ExpiryList">
+      <th scope="row">{{expiry.PURCHASEID}}</th>
+       <td>{{expiry.MEDID}}</td>
+       <td>{{expiry.MEDNAME}}</td>
+      <td>{{expiry.EXPIRYDATE | date}}</td>
+      <td>{{expiry.PURCHASEPRICE}}</td>
+      <td>{{expiry.PURCHASEQUANTITY}}</td>
+      <td>{{expiry.SUPID}}</td>
+    </tr>
+  </tbody>
+</table>

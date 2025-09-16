@@ -1,0 +1,36 @@
+<div class="container">
+
+  <div class="box">
+    <h2 style="color: #2f3542;"><strong>ADD MEDICINE</strong></h2>
+    <form #UserForm="ngForm" (ngSubmit)="UserForm.valid? addmedicine() : ''">
+      <label>Medicine name: </label>
+      <input type="text"  placeholder="enter medicine name" [(ngModel)]="medicine.medname" name="medname" class="formcontrol"
+        #mednam="ngModel" required >
+
+      <div *ngIf="mednam.invalid && UserForm.submitted" style="color:red;">
+        <small >Name should contain only letters and spaces.</small>
+      </div>
+      <label>Medicine Type: </label>
+      <input type="text"  placeholder="enter medicine type" [(ngModel)]="medicine.medtype" name="medtype" class="formcontrol"
+        #mednam="ngModel" required >
+        <label>Salt Type: </label>
+      <input type="text"  placeholder="enter Salt type" [(ngModel)]="medicine.salttype" name="salttype" class="formcontrol"
+        #mednam="ngModel" required >
+      <label>Manufacturing Date: </label>
+      <input type="date"  placeholder="enter manufacturing date" [(ngModel)]="medicine.manufacdate" name="manufacdate" class="formcontrol"
+        #mednam="ngModel" required >
+      <!-- <div *ngIf="errmsg" style="color: red;">
+        {{ errmsg }}
+      </div> -->
+      <br>
+      <br>
+      <!-- <button class="btn btn-outline-success" type="submit">Add Medicine</button> -->
+      <br>
+      <p-toast></p-toast>
+      <p-button type="button" pRipple (click)="showSuccess()" label="Add" severity="success" />
+      <!-- <div *ngIf="msg" class="alert alert-info mt-2" style="color: green;">
+          {{msg}}
+      </div> -->
+    </form>
+  </div>
+</div>

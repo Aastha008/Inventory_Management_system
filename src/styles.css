@@ -1,0 +1,9 @@
+/* You can add global styles to this file, and also import other style files */
+
+.p-confirm-dialog {
+  z-index: 1050 !important;
+  position: fixed !important;
+  top: 20% !important;
+  left: 50% !important;
+  transform: translateX(-50%) !important;
+}

@@ -1,0 +1,101 @@
+<!--<h2>Supplier Details</h2>
+<br>
+
+
+<table class="table">
+  <thead>
+    <tr>
+      <th scope="col">SR.NO</th>
+      <th scope="col">Supplier name</th>
+      <th scope="col">Supplier email</th>
+      <th scope="col">Supplier Address</th>
+      <th scope="col">Get list</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let supplier of SupplierList">
+      <th scope="row">{{supplier.SUPID}}</th>
+      <td>{{supplier.SUPNAME}}</td>
+      <td>{{supplier.SUPEMAIL}}</td>
+      <td>{{supplier.SUPADD}}</td>
+      <td>
+        <button (click)="viewMedicines(supplier.SUPID)">View Medicines</button>
+      </td>
+    </tr>
+  </tbody>
+</table>
+-->
+<p-toast></p-toast>
+<p-confirmDialog></p-confirmDialog>
+<h2 style="color: #2f3542; text-align: center;"><strong>SUPPLIER DETAILS</strong></h2>
+<br>
+<br>
+<table class="table table-bordered table-striped">
+  <thead>
+    <tr>
+      <th scope="col">SR.NO</th>
+      <th scope="col">Supplier Id</th>
+      <th scope="col">Supplier name</th>
+      <th scope="col">Supplier email</th>
+      <th scope="col">Supplier Address</th>
+      <th scope="col">Get list</th>
+      <th scope="col">Delete supplier</th>
+    </tr>
+  </thead>
+  <tbody>
+    <ng-container *ngFor="let supplier of SupplierList; let i=index">
+      <!-- Supplier row -->
+      <tr [class.table-active]="selectedSUPID === supplier.SUPID">
+        <th>{{i+1}}</th>
+        <th>{{ supplier.SUPID }}</th>
+        <td>{{ supplier.SUPNAME }}</td>
+        <td>{{ supplier.SUPEMAIL }}</td>
+        <td>{{ supplier.SUPADD }}</td>
+        <td>
+          <button class="btn btn-primary btn-sm" (click)="viewMedicines(supplier.SUPID)">
+            View Medicines
+          </button>
+          </td>
+           <td>
+            <i (click)="deleteSup(supplier.SUPID); $event.stopPropagation()" class="fa fa-trash delete-icon"></i>
+        </td>
+      </tr>
+
+      <!-- Expanded medicine list row -->
+      <tr *ngIf="selectedSUPID === supplier.SUPID">
+        <td colspan="5">
+          <div *ngIf="selectedMedicines && selectedMedicines.length > 0; else noMeds">
+            <h5>Medicines Supplied</h5>
+            <table class="table table-bordered ">
+              <thead>
+                <tr>
+                  <th>Id</th>
+                  <th>Name</th>
+                  <th>Quantity</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr *ngFor="let med of selectedMedicines">
+                  <td>{{ med.MEDID }}</td>
+                  <td>{{ med.MEDNAME }}</td>
+                  <td>{{ med.AVAILABLEQUANTITY }}</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <ng-template #noMeds>
+            <p>No medicines found for this supplier.</p>
+          </ng-template>
+        </td>
+      </tr>
+    </ng-container>
+  </tbody>
+</table>
+
+<!-- Optional message -->
+<div *ngIf="msg" class="alert alert-info mt-2">
+  {{ msg }}
+</div>
+
+
+

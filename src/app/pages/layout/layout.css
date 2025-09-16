@@ -1,0 +1,39 @@
+:host {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+/* Header stays on top */
+app-header {
+  height: 60px;
+  width: 100%;
+  flex-shrink: 0;
+  background-color: #2c3e50;
+  color: white;
+}
+
+/* Main area holds sidebar and content */
+.main-content {
+  display: flex;
+  flex: 1;
+  overflow: hidden;
+}
+
+/* Sidebar */
+app-side-bar {
+  width: 240px;
+  background-color: #34495e;
+  color: white;
+  height: 100%;
+  flex-shrink: 0;
+  /* overflow-y: auto; */
+}
+
+/* Main Router Content */
+.router-view {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+  background-color: #ecf0f1;
+}

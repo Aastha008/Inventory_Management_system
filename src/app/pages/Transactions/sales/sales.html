@@ -1,0 +1,34 @@
+<div class="container">
+  <div class="box">
+    <h2 style="color: #2f3542;"><strong>ADD SALE DETAILS</strong></h2>
+    <form #usersForm="ngForm" (ngSubmit)="addSale(); usersForm.resetForm()">
+      <label>Medicine</label>
+      <select [(ngModel)]="sale.medid" name="medid" class="formcontrol" required>
+        <option value="" disabled>Select Medicine</option>
+        <option *ngFor="let med of purchase" [value]="med.MEDID">
+          {{ med.MEDNAME }} -- {{med.SUPNAME}}
+        </option>
+      </select>
+      <br><br>
+      <label>Sales Date</label>
+      <input type="date" [(ngModel)]="sale.saledate" name="saledate" class="formcontrol" placeholder="Enter Sale Date" required />
+      <br><br>
+
+      <label>Sales Price</label>
+      <input type="number" [(ngModel)]="sale.saleprice" name="saleprice" placeholder="Enter Sale Price" class="formcontrol" required />
+      <br><br>
+      <label>Quantity</label>
+      <input type="number" [(ngModel)]="sale.salequantity" name="salequantity" placeholder="Enter Sale Quantity" class="formcontrol" required />
+      <br><br>
+
+      <button type="submit" class="btn btn-success">Add Sale</button>
+
+       <div *ngIf="msg" class="alert alert-info mt-2" style="color: green;">
+          {{msg}}
+      </div>
+       <div *ngIf="errmsg" class="alert alert-info mt-2" style="color: red;">
+          {{errmsg}}
+      </div>
+    </form>
+  </div>
+</div>

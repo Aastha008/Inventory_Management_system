@@ -1,0 +1,14 @@
+.delete-icon {
+  color: red;
+  font-size: 20px;
+  display: block;
+  text-align: center;
+  margin: auto;
+  cursor: pointer;
+  transition: filter 0.3s, transform 0.2s;
+}
+
+.delete-icon:hover {
+  filter: drop-shadow(0 4px 4px rgba(0, 0, 0, 0.4));
+  transform: translateY(-1px);
+}

@@ -1,0 +1,51 @@
+
+.card-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  padding: 40px 20px;
+  max-width: 1200px;
+  margin: auto;
+  background-color: aliceblue;
+}
+
+.count-card {
+  background: linear-gradient(135deg, #f0ccd4, #e5dee3);
+  color: #2f3542;
+  width: 240px;
+  height: 140px;
+  padding: 25px 20px;
+  border-radius: 16px;
+  box-shadow: 0 6px 16px rgba(194, 163, 186, 0.3);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.count-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 20px  rgba(194, 163, 186, 0.3);
+}
+
+.count-card h3 {
+  margin: 0;
+  font-size: 1.3rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.count-card p {
+  margin: 10px 0 0;
+  font-size: 2rem;
+  font-weight: bold;
+}
+.count-card .icon {
+  font-size: 30px;
+  margin-bottom: 10px;
+  color: #2f3542;
+}
+

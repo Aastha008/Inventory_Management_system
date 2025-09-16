@@ -1,0 +1,57 @@
+.navbar-brand{
+    align-items: center;
+    text-align: center;
+}
+.user-details-box {
+  position: absolute;
+  top: 60px;
+  right: 20px;
+  width: 250px;
+  border: 1px solid black;
+  background-color: #ffffff;
+  color: #2f3542;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  padding: 16px;
+  z-index: 1000;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+.user-details-box p {
+  margin: 8px 0;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.user-details-box p strong {
+  display: inline-block;
+  width: 80px;
+  color: #57606f;
+}
+
+.user-details-box::before {
+  content: "";
+  position: absolute;
+  top: -10px;
+  right: 20px;
+  border-width: 0 10px 10px 10px;
+  border-style: solid;
+  border-color: transparent transparent #ffffff transparent;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.icon:hover {
+  filter: drop-shadow(0 4px 4px rgba(0, 0, 0, 0.4));
+  transform: translateY(-1px);
+}
+

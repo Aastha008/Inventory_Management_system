@@ -1,0 +1,26 @@
+<br>
+<br>
+<h3>Medicines low on stock</h3>
+<br>
+<table class="table table-bordered table-striped">
+  <thead>
+    <tr>
+      <th scope="col">Medicine Id</th>
+      <th scope="col">Medicine Name</th>
+      
+      <th scope="col">Available Quantity</th>
+     
+      
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let ls of LowStockList">
+      <th scope="row">{{ls.PURCHASEID}}</th>
+      
+       <td>{{ls.MEDNAME}}</td>
+      
+      <td>{{ls.AVAILABLEQUANTITY}}</td>
+      
+    </tr>
+  </tbody>
+</table>
